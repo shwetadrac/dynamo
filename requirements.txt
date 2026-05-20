@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+apscheduler
+httpx
+jinja2
+python-multipart
+itsdangerous

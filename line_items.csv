@@ -1,0 +1,13 @@
+id,creative_id,creative_name,city,state,bid,daily_budget
+1,C1,Beat the heat,Mumbai,paused,1.20,500
+2,C2,Rainy day pick-me-up,Mumbai,paused,1.10,500
+3,C3,Refresh anytime,Mumbai,active,0.90,500
+4,C1,Beat the heat,Delhi,paused,1.20,500
+5,C2,Rainy day pick-me-up,Delhi,paused,1.10,500
+6,C3,Refresh anytime,Delhi,active,0.90,500
+7,C1,Beat the heat,Bangalore,paused,1.20,500
+8,C2,Rainy day pick-me-up,Bangalore,paused,1.10,500
+9,C3,Refresh anytime,Bangalore,active,0.90,500
+10,C1,Beat the heat,Chennai,paused,1.20,500
+11,C2,Rainy day pick-me-up,Chennai,paused,1.10,500
+12,C3,Refresh anytime,Chennai,active,0.90,500
